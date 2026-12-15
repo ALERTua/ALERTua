@@ -9,9 +9,7 @@
 
 #### Self-Hosting | Home Automation
 
-- Ukrainian Text-to-Speech inference for Home Assistant: 🐍🐳
-  - [Docker container for patriotyk/styletts2_ukrainian Gradio app](https://github.com/ALERTua/patriotyk_styletts2_ukrainian_docker)
-  - [Docker container with OpenAI TTS API endpoints for the patriotyk/styletts2-ukrainian Gradio app](https://github.com/ALERTua/styletts2-ukrainian-openai-tts-api)
+- [ha-holos-tts](https://github.com/ALERTua/ha-holos-tts) Ukrainian Text-to-Speech server for Home Assistant: Wyoming and an OpenAI-compatible API in one container. 🏠🤖🐍🐳
 - Ukrainian Speech-to-Text inference for Home Assistant: 🐍🐳
   - [Docker container for Ukrainian Speech to Text inference Gradio app](https://github.com/ALERTua/stt_ukrainian_docker)
   - [Docker container with OpenAI STT API endpoints for the Docker image ALERTua/stt_ukrainian_docker](https://github.com/ALERTua/stt-ukrainian-api)
